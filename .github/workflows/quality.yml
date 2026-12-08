@@ -27,7 +27,7 @@ jobs:
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version: '24'
-      - run: npm ci && node --test src/lib/scoreMath.test.js && npm run build
+      - run: npm ci && node --test src/lib/*.test.js && npm run build
         working-directory: careercast/frontend
   model-quality-gate:
     runs-on: ubuntu-latest

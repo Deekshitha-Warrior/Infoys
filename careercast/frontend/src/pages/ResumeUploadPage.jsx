@@ -12,6 +12,7 @@ import { Link } from "react-router-dom";
 import DashboardLayout from "../components/DashboardLayout";
 import { Ring } from "./IntelligencePage";
 import api from "../api";
+import LocalResumeImport from "../components/LocalResumeImport";
 export default function ResumeUploadPage() {
   const input = useRef(null),
     [file, setFile] = useState(null),
@@ -142,6 +143,7 @@ export default function ResumeUploadPage() {
           {message}
         </div>
       )}
+      <LocalResumeImport />
       <div className="resume-top-grid">
         <section className="panel upload-panel">
           <div className="card-heading">

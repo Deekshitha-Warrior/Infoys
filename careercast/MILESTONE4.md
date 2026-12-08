@@ -1,5 +1,14 @@
 # Milestone 4 - Packaging, Testing and Finalization
 
+## December workspace additions
+
+See [the reference comparison](docs/WORKSPACE_ADDITIONS.md) for new practice,
+interview, credential, application, progress, search, notification, support,
+account-security, appearance and browser-extraction workflows. Verification:
+25 backend tests, eight frontend tests, production build and actual browser
+PDF/DOCX extraction passed. These additions do not change model acceptance.
+Evidence is in artifacts/workspace_verification.json.
+
 ## Delivered implementation
 
 - pip-installable `careercast-intelligence` 0.4.0 source distribution and wheel

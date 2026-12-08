@@ -61,4 +61,9 @@ def get_current_user(
     user = db.query(models.User).filter(models.User.user_id == int(user_id)).first()
     if user is None:
         raise HTTPException(status_code=401, detail="User not found")
+
+    security = db.get(models.AccountSecurity, user.user_id)
+    version = security.token_version if security else 0
+    if payload.get("ver", 0) != version:
+        raise HTTPException(status_code=401, detail="Session ended. Please sign in again.")
     return user

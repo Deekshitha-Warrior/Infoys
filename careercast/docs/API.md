@@ -29,6 +29,13 @@ Register/login take JSON, not OAuth form fields. Protected endpoints require
 | POST | `/api/intelligence/gap-feedback` | Feedback | Bearer token |
 | POST | `/api/intelligence/cohort` | Cohort | Bearer token |
 | POST | `/api/intelligence/recommendation-feedback` | Feedback | Bearer token |
+| POST | `/api/workspace/password` | Change Password | Bearer token |
+| POST | `/api/workspace/sign-out-all` | Sign Out All | Bearer token |
+| GET | `/api/workspace/activity` | Activity | Bearer token |
+| GET | `/api/workspace/tickets` | Tickets | Bearer token |
+| POST | `/api/workspace/tickets` | Create Ticket | Bearer token |
+| POST | `/api/workspace/tickets/{ticket_id}/close` | Close Ticket | Bearer token |
+| POST | `/api/workspace/feedback` | Feedback | Bearer token |
 | GET | `/` | Root | Public |
 | GET | `/health` | Health | Public |
 

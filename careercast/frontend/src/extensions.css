@@ -1,0 +1,513 @@
+/* Shared additions use the existing navy/violet workspace design. */
+.progress-number { display:block; font-size:30px; margin:16px 0; }
+[data-theme=dark] .standard-workspace .quick-actions :is(a,button) { background:#252b49; color:#d6c7ff; border-color:#424969; }
+.extension-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(270px, 1fr);
+  gap: 22px;
+  margin: 22px 0;
+  align-items: start;
+}
+.extension-stack {
+  display: grid;
+  gap: 22px;
+  min-width: 0;
+}
+.extension-tabs,
+.extension-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 18px 0;
+}
+.extension-form form,
+.extension-form {
+  line-height: 1.7;
+}
+.extension-form form {
+  display: grid;
+  gap: 16px;
+  margin: 18px 0;
+}
+.extension-form label,
+.extension-search {
+  display: grid;
+  gap: 7px;
+  font-weight: 550;
+  margin: 12px 0;
+}
+.extension-form input:not([type="checkbox"]):not([type="radio"]),
+.extension-form textarea,
+.extension-form select,
+.extension-search input,
+.saved-record select {
+  width: 100%;
+  border: 1px solid #deddec;
+  background: #fbfaff;
+  border-radius: 10px;
+  padding: 12px 14px;
+  color: #24334f;
+  font: inherit;
+  min-width: 0;
+}
+.extension-form textarea {
+  resize: vertical;
+}
+.extension-form input:focus-visible,
+.extension-form textarea:focus-visible,
+.extension-form select:focus-visible,
+.extension-search input:focus-visible {
+  outline: 3px solid #b9a4f1;
+  outline-offset: 2px;
+}
+.extension-row {
+  display: flex;
+  gap: 15px;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-bottom: 1px solid #ebe7f4;
+}
+.extension-row small,
+.search-results small,
+.helper-window small {
+  display: block;
+  color: #6c7891;
+  font-size: 12px;
+  font-weight: 400;
+  margin-top: 5px;
+}
+.quiz-question {
+  border: 0;
+  border-top: 1px solid #e8e3f4;
+  margin: 22px 0;
+  padding: 18px 0 0;
+  min-width: 0;
+}
+.quiz-question legend {
+  font-size: 15px;
+  font-weight: 650;
+  padding-right: 10px;
+}
+.quiz-question label,
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 400;
+  padding: 8px 0;
+}
+.quiz-question input,
+.checkbox-row input {
+  accent-color: #7351ca;
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+.answer-correct {
+  color: #167654;
+}
+.answer-review {
+  color: #a15b1c;
+}
+.practice-result {
+  background: #f0eaff;
+  border-radius: 14px;
+  padding: 20px;
+}
+.interview-step {
+  display: block;
+  text-align: left;
+  width: 100%;
+  padding: 13px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  margin: 5px 0;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+.interview-step.active {
+  background: #f0eaff;
+  border-color: #cdbdf4;
+  color: #6035b9;
+}
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin: 20px 0;
+}
+.resource-tile {
+  border: 1px solid #e8e2f3;
+  background: linear-gradient(145deg, #fdfcff, #f6f3ff);
+  border-radius: 15px;
+  padding: 20px;
+}
+.resource-tile h3 {
+  margin: 12px 0;
+}
+.resource-tile p {
+  color: #6d7790;
+  line-height: 1.7;
+}
+.resource-tile a,
+.search-results a,
+.panel > a {
+  color: #6741be;
+  font-weight: 550;
+}
+.saved-record {
+  border-top: 1px solid #e8e3f4;
+  padding: 18px 0;
+}
+.saved-record label {
+  display: grid;
+  gap: 7px;
+  margin-top: 12px;
+}
+.text-button {
+  color: #704bb4;
+  background: transparent;
+  border: 0;
+  padding: 10px 0;
+  cursor: pointer;
+  display: block;
+  font: inherit;
+}
+.faq-item {
+  padding: 16px 0;
+  border-bottom: 1px solid #e8e3f4;
+}
+.faq-item summary {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.faq-item p {
+  white-space: pre-wrap;
+  line-height: 1.8;
+  color: #6d7790;
+}
+.faq-item small {
+  margin-left: 10px;
+  color: #7351b7;
+}
+.notification-item {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e8e3f4;
+  padding: 20px 0;
+}
+.notification-item p {
+  color: #6d7790;
+  margin: 8px 0;
+}
+.notification-link {
+  color: #6f55a9;
+  padding: 9px;
+  border-radius: 10px;
+  background: #f0edfa;
+}
+.search-results {
+  display: grid;
+  gap: 9px;
+  margin: 15px 0 26px;
+}
+.search-results > a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: #f8f6ff;
+  border: 1px solid #e9e3f5;
+  border-radius: 10px;
+}
+.password-rules {
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 5px;
+}
+.local-resume {
+  margin: 18px 0 24px;
+}
+.local-resume summary {
+  cursor: pointer;
+}
+.local-resume details[open] > p {
+  margin: 15px 0;
+}
+.local-resume input[type="file"] {
+  display: block;
+}
+.career-helper {
+  position: fixed;
+  right: 25px;
+  bottom: 22px;
+  z-index: 65;
+  max-width: calc(100vw - 30px);
+}
+.helper-toggle {
+  border: 1px solid #a294d2;
+  background: #5c3fac;
+  color: white;
+  border-radius: 30px;
+  padding: 13px 18px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  box-shadow: 0 6px 24px #30244d30;
+  cursor: pointer;
+  font: inherit;
+  margin-left: auto;
+}
+.helper-window {
+  width: 350px;
+  max-width: calc(100vw - 30px);
+  border: 1px solid #e0d8f2;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 15px 60px #16214033;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+.helper-window header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px;
+  background: #f5f0ff;
+}
+.helper-window button {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.helper-messages {
+  padding: 17px;
+  max-height: 350px;
+  overflow-y: auto;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.helper-messages > div {
+  margin: 12px 0;
+}
+.helper-question {
+  background: #ece5fc;
+  padding: 10px;
+  border-radius: 10px;
+}
+.helper-messages a {
+  color: #6940bc;
+}
+.helper-suggestions {
+  display: grid;
+  gap: 8px;
+}
+.helper-suggestions button {
+  text-align: left;
+  border: 1px solid #e7dff8;
+  padding: 9px;
+  border-radius: 9px;
+}
+.helper-window form {
+  display: flex;
+  border-top: 1px solid #e0d8f2;
+  padding: 10px;
+  gap: 8px;
+}
+.helper-window input {
+  border: 0;
+  background: transparent;
+  min-width: 0;
+  flex: 1;
+  padding: 8px;
+  color: inherit;
+  font: inherit;
+}
+.helper-window form button {
+  padding: 8px;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --cc-page: #101626;
+  --cc-ivory: #182035;
+  --cc-text: #e1e7f7;
+  --cc-muted: #aab5cd;
+  --cc-border: #33405b;
+}
+[data-theme="dark"] body {
+  background: #101626;
+  color: #e1e7f7;
+}
+[data-theme="dark"] .standard-workspace {
+  background: #101626;
+  background-image: radial-gradient(
+    ellipse at 85% 0,
+    #222143 0,
+    transparent 60%
+  );
+  color: #dce4f6;
+  --navy: #e1e7f7;
+  --muted: #acb7ce;
+}
+[data-theme="dark"] .standard-workspace :is(h1, h2, h3, h4, strong, legend) {
+  color: #e8edfb;
+}
+[data-theme="dark"]
+  .standard-workspace
+  :is(
+    .panel,
+    .standard-card,
+    .quick-action-card,
+    .career-gallery-card,
+    .feature-card,
+    .stat-card,
+    .roadmap-item,
+    .score-math-card,
+    .helper-window,
+    .bg-white,
+    .topbar-right .user-menu
+  ) {
+  background: #1a2338;
+  border-color: #33405b;
+  color: #dce4f6;
+}
+[data-theme="dark"] .standard-workspace :is(.cc-topbar, .workspace-footer) {
+  background: #141c2f;
+  border-color: #303c54;
+  color: #c4d0e9;
+}
+[data-theme="dark"]
+  .standard-workspace
+  :is(
+    .muted,
+    .data-note,
+    .limitations,
+    .resource-tile p,
+    .faq-item p,
+    .notification-item p,
+    .score-math-card p,
+    .score-model-breakdown small,
+    .workspace-breadcrumb,
+    .workspace-footer,
+    .workspace-search input,
+    .user-menu small
+  ) {
+  color: #b2bfd8;
+}
+[data-theme="dark"]
+  .standard-workspace
+  :is(
+    .secondary,
+    .resource-tile,
+    .practice-result,
+    .interview-step.active,
+    .search-results > a,
+    .helper-window header,
+    .helper-question,
+    .score-model-breakdown > div > span,
+    .learning-library-switch,
+    .learning-library-card,
+    .metric-track,
+    .notification-link,
+    .workspace-search
+  ) {
+  background: #252b49;
+  border-color: #424969;
+  color: #d6c7ff;
+}
+[data-theme="dark"]
+  .standard-workspace
+  :is(input:not([type="radio"]):not([type="checkbox"]), textarea, select) {
+  background: #101a2d;
+  border-color: #42506b;
+  color: #e1e7f7;
+}
+[data-theme="dark"]
+  .standard-workspace
+  :is(
+    .extension-row,
+    .quiz-question,
+    .faq-item,
+    .saved-record,
+    .notification-item,
+    .resource-tile,
+    .helper-window form
+  ) {
+  border-color: #35415a;
+}
+[data-theme="dark"]
+  .standard-workspace
+  :is(a, .text-button, .resource-tile a, .search-results a) {
+  color: #c4acff;
+}
+[data-theme="dark"] .standard-workspace .primary,
+[data-theme="dark"] .standard-workspace .side-link[aria-current="page"],
+[data-theme="dark"] .standard-workspace .helper-toggle {
+  color: white;
+}
+[data-theme="dark"] .standard-workspace :is(.green-pill, .success-banner) {
+  background: #133e37;
+  color: #86dfc3;
+}
+[data-theme="dark"] .standard-workspace :is(.lavender-pill, .ai-badge) {
+  background: #342c51;
+  color: #d5c0ff;
+}
+[data-theme="dark"] .standard-workspace :is(.answer-correct) {
+  color: #83ddbc;
+}
+[data-theme="dark"] .standard-workspace :is(.answer-review) {
+  color: #f0c28a;
+}
+[data-theme="dark"]
+  .standard-workspace
+  :is(.score-math-card code, .score-model-breakdown code) {
+  background: #252d46;
+  color: #c6b3ef;
+}
+[data-theme="dark"] .standard-workspace :is(.error-banner) {
+  background: #462b3d;
+  color: #ffd7e5;
+}
+@media (max-width: 1000px) {
+  .extension-columns {
+    grid-template-columns: 1fr;
+  }
+  .resource-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .resource-grid {
+    grid-template-columns: 1fr;
+  }
+  .extension-columns {
+    gap: 15px;
+  }
+  .notification-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .career-helper {
+    right: 14px;
+    bottom: 14px;
+  }
+  .helper-toggle {
+    padding: 10px 13px;
+  }
+  .topbar-right .notification-link {
+    display: flex;
+  }
+  .standard-workspace .nav-caption span {
+    display: none;
+  }
+}

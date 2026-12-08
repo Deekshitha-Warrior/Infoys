@@ -1,5 +1,16 @@
 # Release and reproducibility guide
 
+## 8 December 2026 workspace expansion
+
+The source and Python distributions include account-token version checks,
+password change, activity and private support/feedback endpoints. New tables
+are additive at startup. React adds the workflows in WORKSPACE_ADDITIONS.md,
+including lazy-loaded PDF.js and Mammoth for local document extraction.
+Run npm ci after updating the frontend. React Router and compatible transitive
+dependencies were updated; npm audit reports zero vulnerabilities in the
+checked lockfile. Restart the backend to load the new routes and tables.
+Existing account/profile/resume records and uploads are preserved.
+
 Version 0.4.0 packages the API/CLI and existing model weights. The React source
 is distributed separately in the full-project ZIP. No private resume, DB, token,
 MLflow store, virtual environment or node_modules should enter the wheel/ZIP.

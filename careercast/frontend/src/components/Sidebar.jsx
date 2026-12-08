@@ -13,6 +13,11 @@ import {
   CircleHelp,
   LogOut,
   ArrowUpRight,
+  ClipboardCheck,
+  MessagesSquare,
+  Award,
+  BriefcaseBusiness,
+  Bell,
 } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
 const items = [
@@ -23,6 +28,12 @@ const items = [
   ["/resume", "Resume Analyzer", FileText],
   ["/profile", "My Profile", UserRound],
   ["/models", "Model Evaluation", FlaskConical],
+  ["/assessments", "Assessments", ClipboardCheck],
+  ["/interview", "Mock Interview", MessagesSquare],
+  ["/certificates", "Certificates", Award],
+  ["/opportunities", "Opportunities", BriefcaseBusiness],
+  ["/progress", "My Progress", ChartNoAxesCombined],
+  ["/notifications", "Notifications", Bell],
 ];
 export default function Sidebar() {
   const { logout } = useAuth();
@@ -39,7 +50,7 @@ export default function Sidebar() {
         </span>
       </NavLink>
       <p className="nav-caption">
-        YOUR WORKSPACE <span>01 — 07</span>
+        YOUR WORKSPACE <span>01 — 13</span>
       </p>
       <nav aria-label="Main navigation">
         {items.map(([to, label, Icon]) => (

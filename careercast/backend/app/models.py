@@ -79,3 +79,37 @@ class RecommendationFeedback(Base):
     profile_hash = Column(String(64), nullable=False)
     rating = Column(Integer, nullable=False)
     updated_at = Column(DateTime(timezone=True), server_default=func.now(), onupdate=func.now())
+
+
+class AccountSecurity(Base):
+    __tablename__ = "account_security"
+    user_id = Column(Integer, ForeignKey("users.user_id"), primary_key=True)
+    token_version = Column(Integer, nullable=False, default=0)
+
+
+class AccountEvent(Base):
+    __tablename__ = "account_events"
+    event_id = Column(Integer, primary_key=True)
+    user_id = Column(Integer, ForeignKey("users.user_id"), nullable=False, index=True)
+    event = Column(String(40), nullable=False)
+    created_at = Column(DateTime(timezone=True), server_default=func.now())
+
+
+class SupportTicket(Base):
+    __tablename__ = "support_tickets"
+    ticket_id = Column(Integer, primary_key=True)
+    user_id = Column(Integer, ForeignKey("users.user_id"), nullable=False, index=True)
+    subject = Column(String(160), nullable=False)
+    message = Column(Text, nullable=False)
+    status = Column(String(20), nullable=False, default="open")
+    created_at = Column(DateTime(timezone=True), server_default=func.now())
+
+
+class ProductFeedback(Base):
+    __tablename__ = "product_feedback"
+    feedback_id = Column(Integer, primary_key=True)
+    user_id = Column(Integer, ForeignKey("users.user_id"), nullable=False, index=True)
+    rating = Column(Integer, nullable=False)
+    category = Column(String(40), nullable=False)
+    comment = Column(Text, nullable=False)
+    created_at = Column(DateTime(timezone=True), server_default=func.now())

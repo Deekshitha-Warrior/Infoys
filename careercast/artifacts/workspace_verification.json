@@ -1,0 +1,16 @@
+{
+  "checked_on": "2026-12-08",
+  "reference_repository": "https://github.com/tcaishwarya63-bit/AI-career-intelligence-platform",
+  "reference_commit": "6c268287620f4517abf5a6c56cdde0285b28b5ea",
+  "backend_tests_passed": 25,
+  "frontend_tests_passed": 8,
+  "frontend_build": "passed",
+  "npm_audit_vulnerabilities": 0,
+  "browser_checks": ["quiz scoring", "ticket creation", "credential dates", "application tracking", "workspace search", "notifications", "interview drafts and self-review", "practice timer", "progress aggregation", "dark theme navigation", "mobile overflow", "PDF extraction", "DOCX extraction", "reviewed extraction saved to isolated API"],
+  "test_environment": "Dedicated synthetic account and separate SQLite database; no real-user data used.",
+  "model_weights_changed": false,
+  "model_macro_f1": 0.3697,
+  "required_ci_macro_f1": 0.78,
+  "model_gate_pass": false,
+  "scope": "Feature verification, not a claim that remaining model or pilot benchmarks pass."
+}

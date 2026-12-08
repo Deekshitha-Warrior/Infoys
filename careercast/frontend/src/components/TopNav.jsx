@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { Search, ChevronDown, Sparkles } from "lucide-react";
+import { Search, ChevronDown, Sparkles, Bell } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
 export default function TopNav({ title }) {
   const { user } = useAuth();
@@ -11,16 +11,23 @@ export default function TopNav({ title }) {
         <span aria-hidden="true">/</span>
         <strong>{title}</strong>
       </div>
-      <form action="/careers" className="workspace-search">
+      <form action="/search" className="workspace-search">
         <Search size={17} />
         <input
-          aria-label="Search careers"
+          aria-label="Search workspace"
           name="q"
           placeholder="Find your next direction"
         />
         <kbd>↵</kbd>
       </form>
       <div className="topbar-right">
+        <Link
+          to="/notifications"
+          className="notification-link"
+          aria-label="Open notifications"
+        >
+          <Bell size={19} />
+        </Link>
         <span className="ai-badge">
           <Sparkles size={14} />
           Your workspace

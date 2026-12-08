@@ -3,7 +3,7 @@ from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 
 from ..database import get_db
-from ..models import User
+from ..models import User, AccountSecurity, AccountEvent
 from ..schemas import UserRegister, UserLogin, TokenResponse, UserNameUpdate
 from ..auth import (
     get_current_user,
@@ -33,6 +33,9 @@ def register(payload: UserRegister, db: Session = Depends(get_db)):
     db.commit()
     db.refresh(user)
 
+    db.add(AccountSecurity(user_id=user.user_id, token_version=0))
+    db.add(AccountEvent(user_id=user.user_id, event="registered"))
+    db.commit()
     token = create_access_token({"sub": str(user.user_id)})
     return TokenResponse(
         access_token=token,
@@ -51,7 +54,10 @@ def login(payload: UserLogin, db: Session = Depends(get_db)):
             detail="Invalid email or password.",
         )
 
-    token = create_access_token({"sub": str(user.user_id)})
+    security = db.get(AccountSecurity, user.user_id)
+    db.add(AccountEvent(user_id=user.user_id, event="signed_in"))
+    db.commit()
+    token = create_access_token({"sub": str(user.user_id), "ver": security.token_version if security else 0})
     return TokenResponse(
         access_token=token,
         user_id=user.user_id,

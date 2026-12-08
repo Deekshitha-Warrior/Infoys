@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import DashboardLayout from "../components/DashboardLayout";
 import api from "../api";
+import LocalResumeImport from "../components/LocalResumeImport";
 
 /* ── Tag input ─────────────────────────────────────────────────────────── */
 function TagInput({
@@ -285,6 +286,7 @@ export default function ProfilePage() {
           )}
         </div>
 
+        <LocalResumeImport onSaved={() => window.location.reload()} />
         {/* Alerts */}
         {success && (
           <div className="flex items-center gap-3 bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3 mb-5 animate-fade-in">

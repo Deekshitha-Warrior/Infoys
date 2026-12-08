@@ -4,7 +4,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from .database import engine, Base
-from .routers import auth, profile, resume, intelligence, recommendations, analytics
+from .routers import auth, profile, resume, intelligence, recommendations, analytics, workspace
 
 # Create all DB tables on startup
 Base.metadata.create_all(bind=engine)
@@ -37,6 +37,7 @@ app.include_router(resume.router)
 app.include_router(intelligence.router)
 app.include_router(recommendations.router)
 app.include_router(analytics.router)
+app.include_router(workspace.router)
 
 
 @app.get("/")
