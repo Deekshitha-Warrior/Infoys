@@ -89,3 +89,12 @@ model version career-survey-semantic-v2. The API/CLI expose scores as exploratio
 heuristics; users should review suggestions with context and qualified guidance.
 Hugging Face-style metadata is included for portability; this card is published
 in GitHub, not claimed as independently reviewed or hosted on the Hub.
+
+## Supplemental-data candidate experiment
+
+On 8 December 2026, 478 public feature-only example-resume profiles were tested
+as supplementary fitting data in 48 configurations. The selected candidate
+ensemble scored 36.92% macro F1 on the unchanged survey holdout; XGBoost alone
+scored 44.96%. The candidate was not promoted. This card continues to describe
+the live career-survey-semantic-v2 model at 36.97% macro F1. See
+augmentation_experiment.json and ../docs/MODEL_IMPROVEMENT.md for exact evidence.

@@ -73,3 +73,13 @@ base sentence encoder is Apache 2.0. These are distinct upstream licenses, not a
 new blanket license for every project component. Source attribution is preserved.
 The card is available in the public GitHub source; no separate Hugging Face dataset
 upload, third-party approval or independent benchmark validation is claimed.
+
+## Supplemental fitting-only dataset
+
+The separate supplemental_profiles.json has 478 allowlisted skill/education
+profiles from two pinned public resume corpora. They are curated category proxies,
+not observed career transitions and never part of the original 90-profile test
+set. Duplicate/conflicting feature sets and overlap with the survey are filtered.
+See supplemental_manifest.json and SUPPLEMENTAL_LICENSES.md for provenance,
+transformations, mappings, counts and distinct publisher license declarations.
+The active model was not replaced after the augmentation experiment failed.

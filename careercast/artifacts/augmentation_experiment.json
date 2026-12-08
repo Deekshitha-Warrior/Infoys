@@ -1,0 +1,515 @@
+{
+  "version": "career-augmented-20261208T141254444327Z",
+  "trained_at": "2026-12-08T14:12:54.518744+00:00",
+  "survey_train_rows": 269,
+  "supplemental_rows": 478,
+  "test_rows": 90,
+  "supplemental_class_counts": {
+    "Data Scientist": 10,
+    "Web Developer": 3,
+    "Mechanical Engineer": 3,
+    "Marketing Specialist": 94,
+    "Civil Engineer": 1,
+    "Software Developer": 30,
+    "Business Intelligence Analyst": 5,
+    "Software QA Engineer": 12,
+    "Educator": 88,
+    "Finance Analyst": 232
+  },
+  "configurations": 48,
+  "selection": "Three-fold survey training-only macro F1. Supplemental examples are fitting-only in every fold; source weights and class balance are computed in the fitting fold.",
+  "best_cv": {
+    "logistic_regression": {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 32
+      },
+      "supplemental_weight": 0,
+      "mean_cv_f1_macro": 0.426494
+    },
+    "random_forest": {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "supplemental_weight": 0.15,
+      "mean_cv_f1_macro": 0.349138
+    },
+    "xgboost": {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.15,
+        "max_depth": 2
+      },
+      "supplemental_weight": 0.5,
+      "mean_cv_f1_macro": 0.349511
+    }
+  },
+  "cv_comparisons": [
+    {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 0.5
+      },
+      "supplemental_weight": 0,
+      "mean_cv_f1_macro": 0.389949
+    },
+    {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 0.5
+      },
+      "supplemental_weight": 0.15,
+      "mean_cv_f1_macro": 0.376544
+    },
+    {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 0.5
+      },
+      "supplemental_weight": 0.5,
+      "mean_cv_f1_macro": 0.350151
+    },
+    {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 0.5
+      },
+      "supplemental_weight": 1,
+      "mean_cv_f1_macro": 0.321138
+    },
+    {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 2
+      },
+      "supplemental_weight": 0,
+      "mean_cv_f1_macro": 0.411722
+    },
+    {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 2
+      },
+      "supplemental_weight": 0.15,
+      "mean_cv_f1_macro": 0.399529
+    },
+    {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 2
+      },
+      "supplemental_weight": 0.5,
+      "mean_cv_f1_macro": 0.364246
+    },
+    {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 2
+      },
+      "supplemental_weight": 1,
+      "mean_cv_f1_macro": 0.371644
+    },
+    {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 8
+      },
+      "supplemental_weight": 0,
+      "mean_cv_f1_macro": 0.416407
+    },
+    {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 8
+      },
+      "supplemental_weight": 0.15,
+      "mean_cv_f1_macro": 0.413971
+    },
+    {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 8
+      },
+      "supplemental_weight": 0.5,
+      "mean_cv_f1_macro": 0.421507
+    },
+    {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 8
+      },
+      "supplemental_weight": 1,
+      "mean_cv_f1_macro": 0.407417
+    },
+    {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 32
+      },
+      "supplemental_weight": 0,
+      "mean_cv_f1_macro": 0.426494
+    },
+    {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 32
+      },
+      "supplemental_weight": 0.15,
+      "mean_cv_f1_macro": 0.425255
+    },
+    {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 32
+      },
+      "supplemental_weight": 0.5,
+      "mean_cv_f1_macro": 0.42305
+    },
+    {
+      "model": "logistic_regression",
+      "parameters": {
+        "C": 32
+      },
+      "supplemental_weight": 1,
+      "mean_cv_f1_macro": 0.417084
+    },
+    {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": 8,
+        "min_samples_leaf": 1
+      },
+      "supplemental_weight": 0,
+      "mean_cv_f1_macro": 0.286046
+    },
+    {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": 8,
+        "min_samples_leaf": 1
+      },
+      "supplemental_weight": 0.15,
+      "mean_cv_f1_macro": 0.332364
+    },
+    {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": 8,
+        "min_samples_leaf": 1
+      },
+      "supplemental_weight": 0.5,
+      "mean_cv_f1_macro": 0.322772
+    },
+    {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": 8,
+        "min_samples_leaf": 1
+      },
+      "supplemental_weight": 1,
+      "mean_cv_f1_macro": 0.311848
+    },
+    {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": 8,
+        "min_samples_leaf": 2
+      },
+      "supplemental_weight": 0,
+      "mean_cv_f1_macro": 0.295698
+    },
+    {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": 8,
+        "min_samples_leaf": 2
+      },
+      "supplemental_weight": 0.15,
+      "mean_cv_f1_macro": 0.335672
+    },
+    {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": 8,
+        "min_samples_leaf": 2
+      },
+      "supplemental_weight": 0.5,
+      "mean_cv_f1_macro": 0.335873
+    },
+    {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": 8,
+        "min_samples_leaf": 2
+      },
+      "supplemental_weight": 1,
+      "mean_cv_f1_macro": 0.322301
+    },
+    {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "supplemental_weight": 0,
+      "mean_cv_f1_macro": 0.298684
+    },
+    {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "supplemental_weight": 0.15,
+      "mean_cv_f1_macro": 0.349138
+    },
+    {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "supplemental_weight": 0.5,
+      "mean_cv_f1_macro": 0.30149
+    },
+    {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "supplemental_weight": 1,
+      "mean_cv_f1_macro": 0.300825
+    },
+    {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": null,
+        "min_samples_leaf": 2
+      },
+      "supplemental_weight": 0,
+      "mean_cv_f1_macro": 0.324557
+    },
+    {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": null,
+        "min_samples_leaf": 2
+      },
+      "supplemental_weight": 0.15,
+      "mean_cv_f1_macro": 0.322298
+    },
+    {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": null,
+        "min_samples_leaf": 2
+      },
+      "supplemental_weight": 0.5,
+      "mean_cv_f1_macro": 0.311583
+    },
+    {
+      "model": "random_forest",
+      "parameters": {
+        "max_depth": null,
+        "min_samples_leaf": 2
+      },
+      "supplemental_weight": 1,
+      "mean_cv_f1_macro": 0.309006
+    },
+    {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.05,
+        "max_depth": 2
+      },
+      "supplemental_weight": 0,
+      "mean_cv_f1_macro": 0.243136
+    },
+    {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.05,
+        "max_depth": 2
+      },
+      "supplemental_weight": 0.15,
+      "mean_cv_f1_macro": 0.320544
+    },
+    {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.05,
+        "max_depth": 2
+      },
+      "supplemental_weight": 0.5,
+      "mean_cv_f1_macro": 0.326291
+    },
+    {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.05,
+        "max_depth": 2
+      },
+      "supplemental_weight": 1,
+      "mean_cv_f1_macro": 0.339591
+    },
+    {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.05,
+        "max_depth": 4
+      },
+      "supplemental_weight": 0,
+      "mean_cv_f1_macro": 0.26396
+    },
+    {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.05,
+        "max_depth": 4
+      },
+      "supplemental_weight": 0.15,
+      "mean_cv_f1_macro": 0.329447
+    },
+    {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.05,
+        "max_depth": 4
+      },
+      "supplemental_weight": 0.5,
+      "mean_cv_f1_macro": 0.313797
+    },
+    {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.05,
+        "max_depth": 4
+      },
+      "supplemental_weight": 1,
+      "mean_cv_f1_macro": 0.307056
+    },
+    {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.15,
+        "max_depth": 2
+      },
+      "supplemental_weight": 0,
+      "mean_cv_f1_macro": 0.268797
+    },
+    {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.15,
+        "max_depth": 2
+      },
+      "supplemental_weight": 0.15,
+      "mean_cv_f1_macro": 0.31911
+    },
+    {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.15,
+        "max_depth": 2
+      },
+      "supplemental_weight": 0.5,
+      "mean_cv_f1_macro": 0.349511
+    },
+    {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.15,
+        "max_depth": 2
+      },
+      "supplemental_weight": 1,
+      "mean_cv_f1_macro": 0.344677
+    },
+    {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.15,
+        "max_depth": 4
+      },
+      "supplemental_weight": 0,
+      "mean_cv_f1_macro": 0.264542
+    },
+    {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.15,
+        "max_depth": 4
+      },
+      "supplemental_weight": 0.15,
+      "mean_cv_f1_macro": 0.332216
+    },
+    {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.15,
+        "max_depth": 4
+      },
+      "supplemental_weight": 0.5,
+      "mean_cv_f1_macro": 0.332241
+    },
+    {
+      "model": "xgboost",
+      "parameters": {
+        "learning_rate": 0.15,
+        "max_depth": 4
+      },
+      "supplemental_weight": 1,
+      "mean_cv_f1_macro": 0.304266
+    }
+  ],
+  "models": {
+    "logistic_regression": {
+      "accuracy": 0.5111,
+      "precision_macro": 0.3851,
+      "recall_macro": 0.3782,
+      "f1_macro": 0.3697,
+      "top5_recall": 0.8889
+    },
+    "random_forest": {
+      "accuracy": 0.4444,
+      "precision_macro": 0.2802,
+      "recall_macro": 0.2955,
+      "f1_macro": 0.2821,
+      "top5_recall": 0.8667
+    },
+    "xgboost": {
+      "accuracy": 0.5444,
+      "precision_macro": 0.5246,
+      "recall_macro": 0.4473,
+      "f1_macro": 0.4496,
+      "top5_recall": 0.8778
+    }
+  },
+  "ensemble": {
+    "accuracy": 0.5,
+    "precision_macro": 0.3751,
+    "recall_macro": 0.3837,
+    "f1_macro": 0.3692,
+    "top5_recall": 0.9222
+  },
+  "minimum_macro_f1": 0.78,
+  "threshold_pass": false,
+  "current_macro_f1": 0.3697,
+  "deployed": false,
+  "candidate_directory": "artifacts/candidates/career-augmented-20261208T141254444327Z",
+  "data_sha256": "32838803f9426f59a5ecc2d0802a9ee8ee5527a6b0eaa989a4b9bb1cf2aa5e4c",
+  "limitations": [
+    "Example-resume categories are proxy training labels, not observed first-job outcomes.",
+    "Curated broad mapping follows the existing survey taxonomy; sales is grouped under Marketing Specialist.",
+    "Only allowlisted skill/education terms are retained; raw personal resume text is not saved.",
+    "Exact feature duplicates and feature-set Jaccard >=0.8 overlap with any survey row are excluded.",
+    "Every feature set with conflicting mapped labels is excluded, including its first occurrence.",
+    "These rows are training-only, never replacements for the frozen evaluation profiles.",
+    "Licenses are publisher metadata, not an independent rights audit.",
+    "Survey holdout was evaluated in previous development; not fresh external validation.",
+    "No test labels used to fit or select parameters; no benchmark rows, labels or thresholds changed.",
+    "No automatic promotion, even if a candidate improves. All required promotion criteria need verification."
+  ]
+}
